@@ -1,0 +1,15 @@
+# Prévia: buscadores ficam fora (meta noindex); robôs de prévia de link podem ler.
+User-agent: LinkedInBot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: WhatsApp
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: *
+Disallow: /
